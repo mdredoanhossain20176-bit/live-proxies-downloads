@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.1",
-  "updateUrl": "https://github.com/mdredoanhossain20176-bit/live-proxies-downloads/releases/download/v1.0.1/update_patch.zip",
-  "releaseNotes": "Port selector (HTTP 7383/8080, SOCKS5 1080/5080/9050) is now directly visible.",
+  "latestVersion": "1.0.2",
+  "updateUrl": "https://github.com/mdredoanhossain20176-bit/live-proxies-downloads/releases/download/v1.0.2/update_patch.zip",
+  "releaseNotes": "24-hour sticky IP lock & keep-alive enabled.",
   "forceUpdate": false
 }
