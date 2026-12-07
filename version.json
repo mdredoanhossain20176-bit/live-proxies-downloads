@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.5",
-  "updateUrl": "https://github.com/mdredoanhossain20176-bit/live-proxies-downloads/releases/download/v1.0.5/update_patch.zip",
-  "releaseNotes": "Security Update: Updated Admin credentials & Cloud Sync.",
+  "latestVersion": "1.0.6",
+  "updateUrl": "https://github.com/mdredoanhossain20176-bit/live-proxies-downloads/releases/download/v1.0.6/update_patch.zip",
+  "releaseNotes": "bKash Personal Instant Auto-Verify (TrxID / Last 4 Digits) is now live!",
   "forceUpdate": true
 }
