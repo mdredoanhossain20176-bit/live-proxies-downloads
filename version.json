@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.6",
-  "updateUrl": "https://github.com/mdredoanhossain20176-bit/live-proxies-downloads/releases/download/v1.0.6/update_patch.zip",
-  "releaseNotes": "bKash Personal Instant Auto-Verify (TrxID / Last 4 Digits) is now live!",
+  "latestVersion": "1.0.7",
+  "updateUrl": "https://github.com/mdredoanhossain20176-bit/live-proxies-downloads/releases/download/v1.0.7/update_patch.zip",
+  "releaseNotes": "bKash Personal Auto-Verify settings & SMS Inbox now in Settings page.",
   "forceUpdate": true
 }
