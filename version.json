@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.8",
-  "updateUrl": "https://github.com/mdredoanhossain20176-bit/live-proxies-downloads/releases/download/v1.0.8/update_patch.zip",
-  "releaseNotes": "Fixes API Authentication Failed automatically by syncing active API key from Cloud Master.",
+  "latestVersion": "1.0.10",
+  "updateUrl": "https://github.com/mdredoanhossain20176-bit/live-proxies-downloads/releases/download/v1.0.10/update_patch.zip",
+  "releaseNotes": "Unlimited high-speed bulk proxy scanner & checker (100-50,000 proxies), optimized non-US country results with smart fallback, local/offline credential caching, ipify fallback, and editable paste-to-check proxy box.",
   "forceUpdate": true
 }
